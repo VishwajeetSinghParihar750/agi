@@ -1,0 +1,10 @@
+services:
+  agi:
+    build: .
+    tty: true
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/dist
+    env_file:
+      - .env
